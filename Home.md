@@ -6,8 +6,8 @@
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* k1539
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
