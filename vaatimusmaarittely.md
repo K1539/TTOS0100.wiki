@@ -48,14 +48,29 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+### Profiili X
 
+Keksi näitä lisää!
+
+![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+
+  * Mr Who
+  * Who on 28 vuotias tradenomi. 
+  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
+projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
+Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
+Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+
+  * Arvo: Uskalikot, vaikuttajat
+
+
+### Ryhmä/segmentti:
+
+Opiskelija
+
+### Välineet ja vehkeet:
+
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
