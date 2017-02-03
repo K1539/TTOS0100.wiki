@@ -33,15 +33,11 @@
 
 ## Asiakastarina
 
-[Asiakastarina](profiili-1)
-[Osaava hakkeriopiskelija](Hakkeriopiskelija)
+*[Opiskelija](profiili-1)
+*[Osaava hakkeriopiskelija](Hakkeriopiskelija)
+*[Ohjaaja 1](Ohjaaja-1)
 
-####Ohjaaja 1
-![](https://www.filmindependent.org/wp-content/uploads/2011/08/directorChair03.jpg)
 
-  * Ohjaaja 1
-  * Ohjaaja 1 on JAMKissa opettajana työskentelevä lehtori. 
-  * 
 
 ### Ryhmä/segmentti:
 
