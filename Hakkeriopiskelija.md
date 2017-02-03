@@ -1,4 +1,4 @@
-[](https://pbs.twimg.com/profile_images/700753841495486464/aJgO79C9.png)
+![](https://pbs.twimg.com/profile_images/700753841495486464/aJgO79C9.png)
 
  * Olli Osaava on 23-vuotias JAMKin opiskelija.
  * Olli on taidokas tietokoneen käyttäjä. Hänen mielipuuhaansa on koodaaminen ja pitsan syöminen. Hän ei pidä suihkussa käymisestä.
