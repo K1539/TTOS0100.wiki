@@ -34,6 +34,7 @@
 ## Asiakastarina
 
 [Asiakastarina](profiili-1)
+[Osaava hakkeriopiskelija](Hakkeriopiskelija)
 
 ####Ohjaaja 1
 ![](https://www.filmindependent.org/wp-content/uploads/2011/08/directorChair03.jpg)
