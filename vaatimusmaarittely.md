@@ -33,9 +33,10 @@
 
 ## Asiakastarina
 
-*[Opiskelija](profiili-1)
-*[Osaava hakkeriopiskelija](Hakkeriopiskelija)
-*[Ohjaaja 1](Ohjaaja-1)
+ * [Opiskelija](profiili-1)
+ * [Osaava hakkeriopiskelija](Hakkeriopiskelija)
+ * [Ohjaaja 1](Ohjaaja-1)
+ * [Ohjaaja 2](Ohjaaja-2)
 
 
 
