@@ -2,4 +2,4 @@
  * Veijo Valvoja
  * Veijo työskentelee JAMKissa it-instituutissa opettajana.
  * Veijo valvoo opinnäytetyön prosessia.
- * Veijo on sitä mieltä, että opinnäytetyön arviointi on suoritettava tarkasti ja laadukkaasti, jolloin uusi ja nopeampi arviointiohjelma toisi enemmän aikaa itse opinnäytetyön arviointiin.
+ * Veijo on sitä mieltä, että opinnäytetyön arviointi on suoritettava tarkasti ja laadukkaasti, jolloin uusi ja nopeampi arviointiohjelma toisi enemmän aikaa itse opinnäytetyön arviointiin. 
