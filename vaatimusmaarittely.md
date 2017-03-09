@@ -32,7 +32,8 @@
 
 
 ## Asiakastarina
-  * [Opiskelija1](opiskelija-1)
+  * [Opiskelija](Opiskelija)
+  * [Opettaja](Opettaja)
 
 ## Asiakasprofiilit
 
