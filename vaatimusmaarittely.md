@@ -32,6 +32,9 @@
 
 
 ## Asiakastarina
+  * [Opiskelija1](opiskelija-1)
+
+## Asiakasprofiilit
 
  * [Opiskelija](profiili-1)
  * [Osaava hakkeriopiskelija](Hakkeriopiskelija)
