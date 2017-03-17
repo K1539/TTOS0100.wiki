@@ -70,19 +70,14 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 ![]()
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
+## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
+| REQ001 | Toimii mobiili- / käyttölaitteesta riippumatta, myös yleisimmillä selaimilla. |
+| REQ002 | Kielivaihtoehtoina vähintään suomi/englanti/ruotsi. |
+| REQ003 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
+| REQ004 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -95,16 +90,16 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | Järjestelmään tulee voida kirjautua optiman/ asion tunnuksilla | 
+| REQ002 | Opinnäytetyön onnistuneesta latauksesta tulee kuittaus näytölle | 
+| REQ003 | Onnistuneesta arvioinnista tulee näytölle kuittaus | 
+| REQ004 | Arvioinnista tulee arvioitavan opiskelijan sähköpostiin ilmoitus | 
+| REQ005 | Väärän tunnuksen/ salasanan antajalle 3 tunnin kielto (ip ban) | 
+| REQ006 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos. | 
+| REQ007 | Työn lataaminen on oltava helppoa | 
+| REQ008 | Yleinen käyttökokemus on oltava sujuva | 
 
 
 ### Suorituskyky? (Performance)
@@ -113,18 +108,16 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ001 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
+| REQ002 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | HTTPS sertifikaatti on oltava | Luotettavuus | Web-koodari | 
+| REQ00x | IP-seuranta käytössä | Luotettavuus | Web-koodari | 
 
 
 ### Tietoturva?
@@ -133,13 +126,9 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
+| REQ001 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | Tietoturva | Kuka vastaa | 
+| REQ002 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | Tietoturva | Kuka vastaa | 
+| REQ003 | Yhteys tulee olla salattu | Tietoturva | Kuka vastaa | 
 ### Käytettävyys
 
 
