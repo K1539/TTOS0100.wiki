@@ -157,7 +157,8 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 ## Palvelu MockUp-prototyyppi
 
-
+Linkki mock-uppiin:
+https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5TTlQxZkdHNVFBZA==
 
 
 ![]()
