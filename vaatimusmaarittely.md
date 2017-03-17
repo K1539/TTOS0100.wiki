@@ -11,7 +11,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Palvelun MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -20,16 +20,19 @@
 
 ## Johdatus
 
-
+Tässä wikissä esitellään Jyväskylän ammattikorkeakoulun käyttöön suunniteltu opinnäytetyön arviointisovellus. Vielä tähän päivään asti opinnäytetyöt on arvioitu käsin ja tilaaja, Karo, halusi tämän asian muuttuvan. 
 
 ### Palvelukuvaus
 
+Opinnäytetyön arvioinnin sähköistäminen. Haluttiin sovellus, joka korvaisi nykyisen opinnäytetyön arviointiprosessin. Sovelluksen käyttö tulisi olemaan helppoa ja sitä pystyisi käyttämään niin tietokoneella kuin mobiililaitteellakin.
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
+Jere Liikka K1539.
 
 ## Asiakastarina
   * [Opiskelija](Opiskelija)
