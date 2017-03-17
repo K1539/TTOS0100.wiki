@@ -52,9 +52,7 @@ Jere Liikka K1539.
 
 Opiskelija
 
-### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
@@ -67,7 +65,7 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 ## Asiakaspolku (Customer Journey)
 
-
+Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön arviointityökaluun arvioitavaksi. Arvioija kirjautuu sisään palveluun ja huomaa, että jälleen yksi uusi opinnäytetyö on palautettu. Arvoioija avaa, tutkii ja tämän jälkeen arvioi opinnäytetyön. Oppilas saa tiedon arvioidusta opinnäytetyöstä. Oppilas avaa arvioinnin ja näkee, missä on petrattaavaa. Oppilas palauttaa opinnäytetyön uudelleen, jonka jälkeen se arvioidaan uudelleen. Opinnäytetyö on arvioidaan jonka jälkeen prosessi on valmis.
 
 ![]()
 
