@@ -18,7 +18,7 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-## Johdatus
+## Johdanto
 
 Tässä wikissä esitellään Jyväskylän ammattikorkeakoulun käyttöön suunniteltu opinnäytetyön arviointisovellus. Vielä tähän päivään asti opinnäytetyöt on arvioitu käsin ja tilaaja, Karo, halusi tämän asian muuttuvan. 
 
