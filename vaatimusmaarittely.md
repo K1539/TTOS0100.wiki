@@ -176,16 +176,6 @@ https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5T
 | 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
 ### Ylläpito (Maintenance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -200,7 +190,8 @@ https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5T
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+!tähän kuva!
+![]()
 
 
 # Testauksen vaatimukset (Testing requirements)
@@ -226,9 +217,7 @@ ER-kaavio
 
 ### Dokumentit, standardit ja lähteet
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
 
 
 *Lähteet*
