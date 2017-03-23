@@ -100,6 +100,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ006 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos. | 
 | REQ007 | Työn lataaminen on oltava helppoa | 
 | REQ008 | Yleinen käyttökokemus on oltava sujuva | 
+| REQ009 | Virheen ilmaantuessa näytölle on tultava virheilmoitus (esim. jos OPN lataus epäonnistuu)|
 
 
 ### Suorituskyky? (Performance)
