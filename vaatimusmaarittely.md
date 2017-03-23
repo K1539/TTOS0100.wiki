@@ -72,8 +72,8 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
 | REQ001 | Toimii mobiili- / käyttölaitteesta riippumatta, myös yleisimmillä selaimilla. |
 | REQ002 | Kielivaihtoehtoina vähintään suomi/englanti/ruotsi. |
 | REQ003 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
@@ -107,35 +107,35 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
 | REQ001 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
 | REQ002 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
 
 ### Luotettavuus?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | HTTPS sertifikaatti on oltava | Luotettavuus | Web-koodari | 
-| REQ00x | IP-seuranta käytössä | Luotettavuus | Web-koodari | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ00x | HTTPS sertifikaatti on oltava | | 
+| REQ00x | IP-seuranta käytössä | 
 
 
 ### Tietoturva?
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | Tietoturva | Kuka vastaa | 
-| REQ002 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | Tietoturva | Kuka vastaa | 
-| REQ003 | Yhteys tulee olla salattu | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
+| REQ002 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
+| REQ003 | Yhteys tulee olla salattu | 
 ### Käytettävyys
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
@@ -223,11 +223,5 @@ ER-kaavio
 
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+TODO 
 
