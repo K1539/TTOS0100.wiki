@@ -200,7 +200,7 @@ ER-kaavio
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
