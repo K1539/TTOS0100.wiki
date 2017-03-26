@@ -34,8 +34,10 @@ Karo Saharinen.
 
 Jere Liikka K1539.
 
-## Asiakastarina
-[Opiskelijan näkökulmasta](Opiskelija)
+## Asiakastarina opiskelijan näkökulmasta
+
+Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan opinnäytetyön Ossi lataa työnsä uuteen opinnäytetyön arviointisovellukseen saadakseen arvion työstään, sekä mahdolliset korjauskehotukset. Sovellus lähettää ilmoituksen onnistuneesta opinnäytetyön lataamisesta arvioijille. Ensimmäinen arvioija arvioi Ossin työn ja antaa muutaman korjauskehotuksen. Ossi saa ilmoituksen opinnäytetyön arvioinnista sähköpostiinsa ja käy lukemassa arviointinsa. Ossi korjaa työtään kehotuksien mukaan ja lataa korjatun työn sovellukseen. Opinnäytetyö käy läpi seuraavan arviointiprosessin jossa ensimmäinen, toinen, sekä vertaisarvioija arvioivat työn, jonka jälkeen sovellus laskee arvosanojen keskiarvon. Keskiarvosta lasketaan opinnäytetyön saama arvosana, joka on Ossin työn lopullinen arvosana.
+
 
 ## Asiakasprofiilit
 
@@ -44,12 +46,6 @@ Jere Liikka K1539.
  * [Ohjaaja 1](Ohjaaja-1)
  * [Ohjaaja 2](Ohjaaja-2)
  * [Valvoja](Valvoja)
-
-
-
-### Ryhmä/segmentti:
-
-Opiskelija
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
