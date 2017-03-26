@@ -101,6 +101,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ011 | Työn lataaminen on oltava helppoa | 
 | REQ012 | Yleinen käyttökokemus on oltava sujuva | 
 | REQ013 | Virheen ilmaantuessa näytölle on tultava virheilmoitus (esim. jos OPN lataus epäonnistuu)|
+| REQ014 | Opinnäytetön lataamisesta ilmoitus arvioijalle |
 
 
 ### Suorituskyky? (Performance)
@@ -109,16 +110,16 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ014 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
-| REQ015 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
+| REQ015 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
+| REQ016 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ016 | HTTPS sertifikaatti on oltava | | 
-| REQ017 | IP-seuranta käytössä | 
+| REQ017 | HTTPS sertifikaatti on oltava | | 
+| REQ018 | IP-seuranta käytössä | 
 
 
 ### Tietoturva?
@@ -127,9 +128,9 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ018 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
-| REQ019 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
-| REQ020 | Yhteys tulee olla salattu | 
+| REQ019 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
+| REQ020 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
+| REQ021 | Yhteys tulee olla salattu | 
 
 ### Käytettävyys
 
@@ -137,11 +138,11 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|
-| REQ021 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ022 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ023 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ024 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ025 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ026 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
