@@ -92,15 +92,15 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ001 | Järjestelmään tulee voida kirjautua optiman/ asion tunnuksilla | 
-| REQ002 | Opinnäytetyön onnistuneesta latauksesta tulee kuittaus näytölle | 
-| REQ003 | Onnistuneesta arvioinnista tulee näytölle kuittaus | 
-| REQ004 | Arvioinnista tulee arvioitavan opiskelijan sähköpostiin ilmoitus | 
-| REQ005 | Väärän tunnuksen/ salasanan antajalle 3 tunnin kielto (ip ban) | 
-| REQ006 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos. | 
-| REQ007 | Työn lataaminen on oltava helppoa | 
-| REQ008 | Yleinen käyttökokemus on oltava sujuva | 
-| REQ009 | Virheen ilmaantuessa näytölle on tultava virheilmoitus (esim. jos OPN lataus epäonnistuu)|
+| REQ005 | Järjestelmään tulee voida kirjautua optiman/ asion tunnuksilla | 
+| REQ006 | Opinnäytetyön onnistuneesta latauksesta tulee kuittaus näytölle | 
+| REQ007 | Onnistuneesta arvioinnista tulee näytölle kuittaus | 
+| REQ008 | Arvioinnista tulee arvioitavan opiskelijan sähköpostiin ilmoitus | 
+| REQ009 | Väärän tunnuksen/ salasanan antajalle 3 tunnin kielto (ip ban) | 
+| REQ010 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos. | 
+| REQ011 | Työn lataaminen on oltava helppoa | 
+| REQ012 | Yleinen käyttökokemus on oltava sujuva | 
+| REQ013 | Virheen ilmaantuessa näytölle on tultava virheilmoitus (esim. jos OPN lataus epäonnistuu)|
 
 
 ### Suorituskyky? (Performance)
@@ -109,16 +109,16 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ001 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
-| REQ002 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
+| REQ014 | Kaikki opinnäytetyön ladanneet opiskelijat löydyttävä 4 sekunnissa. | 
+| REQ015 | Opinnäytetyön palvelimelle lataaminen saa viedä enintään 10 sekuntia. | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ00x | HTTPS sertifikaatti on oltava | | 
-| REQ00x | IP-seuranta käytössä | 
+| REQ016 | HTTPS sertifikaatti on oltava | | 
+| REQ017 | IP-seuranta käytössä | 
 
 
 ### Tietoturva?
@@ -127,9 +127,9 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ001 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
-| REQ002 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
-| REQ003 | Yhteys tulee olla salattu | 
+| REQ018 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
+| REQ019 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
+| REQ020 | Yhteys tulee olla salattu | 
 
 ### Käytettävyys
 
@@ -137,11 +137,11 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ021 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ022 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ023 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ024 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ025 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
