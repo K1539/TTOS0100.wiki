@@ -46,6 +46,7 @@ Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan o
  * [Ohjaaja 1](Ohjaaja-1)
  * [Ohjaaja 2](Ohjaaja-2)
  * [Valvoja](Valvoja)
+ * [Vertaisarvioija](Vertaisarvioija)
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
