@@ -130,12 +130,13 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ001 | Vain sertifioidut arvioijat voivat nähdä ja arvioida opinnäytetyöt | 
 | REQ002 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
 | REQ003 | Yhteys tulee olla salattu | 
+
 ### Käytettävyys
 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
