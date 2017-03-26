@@ -35,8 +35,7 @@ Karo Saharinen.
 Jere Liikka K1539.
 
 ## Asiakastarina
-  * [Opiskelija](Opiskelija)
-  * [Opettaja](Opettaja)
+[Opiskelijan näkökulmasta](Opiskelija)
 
 ## Asiakasprofiilit
 
