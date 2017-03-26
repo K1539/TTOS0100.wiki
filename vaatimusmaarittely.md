@@ -59,6 +59,8 @@ Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan o
 
 ![](https://i.imgur.com/1uzp0Xw.png)
 
+## Touchpoint
+![](https://github.com/K1539/TTOS0100/blob/master/Touchpoint-opiskelija.png)
 ## Asiakaspolku (Customer Journey)
 
 Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön arviointityökaluun arvioitavaksi. Arvioija kirjautuu sisään palveluun ja huomaa, että jälleen yksi uusi opinnäytetyö on palautettu. Arvoioija avaa, tutkii ja tämän jälkeen arvioi opinnäytetyön. Oppilas saa tiedon arvioidusta opinnäytetyöstä. Oppilas avaa arvioinnin ja näkee, missä on petrattaavaa. Oppilas palauttaa opinnäytetyön uudelleen, jonka jälkeen se arvioidaan uudelleen. Opinnäytetyö on arvioidaan jonka jälkeen prosessi on valmis.
