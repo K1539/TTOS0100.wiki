@@ -135,7 +135,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | REQ022 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ023 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ024 | Vaatimus? | Käytettävyys | Kuka vastaa | 
@@ -200,7 +200,7 @@ ER-kaavio
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
