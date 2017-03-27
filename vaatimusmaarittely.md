@@ -49,10 +49,6 @@ Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan o
  * [Vertaisarvioija](Vertaisarvioija)
 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-
-
 ## Sidosryhmäkuva (Stakeholder map)
 
 
