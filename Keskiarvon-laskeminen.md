@@ -6,9 +6,12 @@ Palvelun tulee laskea opinnäytetyön kaikkien saatuhen arvosanojen keskiarvo. A
 | ID | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ004 | Järjestelmän tulee näyttää jokaisen opinnäytetyön arvosanojen keskiarvo |
+| REQ007 | Onnistuneesta arvioinnista tulee näytölle kuittaus |
 
 ## Ominaisuuteen liittyvät rajaukset
 
 * Keskiarvoa ei lasketa, ennenkuin opinnäytetyö on saanut kaikki arvostelut.
 
 ## Ominaisuuteen liittyvät testitapaukset
+
+[Testitapaus 4](Testitapaus-4)
