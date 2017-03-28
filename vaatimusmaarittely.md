@@ -156,18 +156,8 @@ https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5T
 | :-: | :-: | 
 | [Opinnäytetyön lataamisesta ilmoitus arvioijalle](Ilmoitus-arvioijalle) | Tärkeä | 
 | [Opinnäytetyön arviointien keskiarvon laskeminen](Keskiarvon-laskeminen) | Melko tärkeä | 
-| [Ominaisuus 3]() | | 
+| [Varoitus liian kauan paikallaan olosta](Paikallaanolo) | Melko tärkeä | 
 
-
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 ### Ylläpito (Maintenance)
 
