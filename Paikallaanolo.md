@@ -11,7 +11,7 @@ Arvioija aloittaa opinnäytetyön. Jostain syystä arviointi keskeytyy ja arvioi
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | ID | Vaatimuksen kuvaus |
 |:-:|:-:|
-|REQ010	15 | minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos |
+|REQ010 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos |
 |REQ013	| Virheen ilmaantuessa näytölle on tultava virheilmoitus (esim. jos OPN lataus epäonnistuu) |
 
 ### Ominaisuuteen liittyvät rajaukset
