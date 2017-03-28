@@ -33,7 +33,7 @@ Opiskelija lataa opinnäytetyönsä palveluun. Kun opinnäytetyö on onnistunees
 
 | Status | |
 |:----:|:----:|
-|  Hylätty | - |
+|  Hyväksytty | - |
 
 
 
