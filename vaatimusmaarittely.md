@@ -50,9 +50,11 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| REQ001 | Toimii mobiili- / käyttölaitteesta riippumatta, myös yleisimmillä selaimilla. |
-| REQ002 | Kielivaihtoehtoina vähintään suomi/englanti/ruotsi. |
-| REQ003 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
+| REQ000 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa |
+| REQ001 | Toimii mobiili- / käyttölaitteesta riippumatta, myös yleisimmillä selaimilla |
+| REQ002 | Kielivaihtoehtoina vähintään suomi/englanti/ruotsi |
+| REQ003 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa |
+| REQ003.5 | Toimii jollain muulla kuin LAMP-stackilla |
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
