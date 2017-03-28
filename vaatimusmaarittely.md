@@ -112,18 +112,6 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ020 | Jos käyttäjä on 10 minuuttia tekemättä mitään, hänet kirjataan ulos (8 minuutin kohdalla varoitus) | 
 | REQ021 | Yhteys tulee olla salattu | 
 
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ022 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ023 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ024 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ025 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ026 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
 
 ## Palvelu MockUp-prototyyppi
 
