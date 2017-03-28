@@ -71,7 +71,6 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ001 | Toimii mobiili- / käyttölaitteesta riippumatta, myös yleisimmillä selaimilla. |
 | REQ002 | Kielivaihtoehtoina vähintään suomi/englanti/ruotsi. |
 | REQ003 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
-| REQ004 | Ylläpito/ päivitystoimenpiteet eivät katkaise palvelun toimintaa. |
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -86,6 +85,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
+| REQ004 | Järjestelmän tulee näyttää jokaisen opinnäytetyön arvosanojen keskiarvo |
 | REQ005 | Järjestelmään tulee voida kirjautua optiman/ asion tunnuksilla | 
 | REQ006 | Opinnäytetyön onnistuneesta latauksesta tulee kuittaus näytölle | 
 | REQ007 | Onnistuneesta arvioinnista tulee näytölle kuittaus | 
