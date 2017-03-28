@@ -23,9 +23,8 @@ Arvioija aloittaa opinnäytetyön. Jostain syystä arviointi keskeytyy ja arvioi
 
 
 
-* [Testitapaus 1](Testitapaus-1)
-* [Testitapaus 2](Testitapaus-2)
-* [Testitapaus 3](Testitapaus-3) 
+* [Testitapaus 5](Testitapaus-5)
+
 
 
 
