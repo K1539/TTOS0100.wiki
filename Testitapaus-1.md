@@ -1,7 +1,7 @@
 ## Testitapaus ID : TCID-1
 
-Testitapauksen suunnittelija: Jere Liikka
-Luontipvm : 29.3.2017
+* Testitapauksen suunnittelija: Jere Liikka
+* Luontipvm : 29.3.2017
 
 ## Päivityshistoria
 
