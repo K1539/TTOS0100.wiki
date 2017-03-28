@@ -14,4 +14,4 @@ Palvelun tulee laskea opinnäytetyön kaikkien saatuhen arvosanojen keskiarvo. A
 
 ## Ominaisuuteen liittyvät testitapaukset
 
-[Testitapaus 4](Testitapaus-4)
+[Testitapaus 2](Testitapaus-2)
