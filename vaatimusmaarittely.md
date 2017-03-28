@@ -125,7 +125,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 [Linkki mock-uppiin](https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5TTlQxZkdHNVFBZA==)
 
-![](http://student.labranet.jamk.fi/~K1539/tiedostot/Sieppaa.PNG)
+[[http://student.labranet.jamk.fi/~K1539/tiedostot/Sieppaa.PNG]]
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
