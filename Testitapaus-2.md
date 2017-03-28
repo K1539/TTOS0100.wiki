@@ -1,7 +1,7 @@
 ## Testitapaus ID : TCID-2
 
 Testitapauksen suunnittelija: Jere Liikka
-Luontipvm : 24.3.2017
+Luontipvm : 29.3.2017
 
 ## Päivityshistoria
 
