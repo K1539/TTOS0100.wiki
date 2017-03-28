@@ -1,23 +1,5 @@
 # Vaatimusmäärittely
 
-
-## Sisällysluettelo
-
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakasprofiilit]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelun MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
-
 ## Johdanto
 
 Tässä wikissä esitellään Jyväskylän ammattikorkeakoulun käyttöön suunniteltu opinnäytetyön arviointisovellus. Vielä tähän päivään asti opinnäytetyöt on arvioitu käsin ja tilaaja, Karo, halusi tämän asian muuttuvan. 
