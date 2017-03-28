@@ -1,7 +1,7 @@
 ## Puutteellinen arviointi
 
-Testitapauksen suunnittelija: Jere Liikka
-Luontipvm : 29.3.2017
+* Testitapauksen suunnittelija: Jere Liikka
+* Luontipvm : 29.3.2017
 
 ## Päivityshistoria
 versio 0.1 - 16.3.2017 - Jere Liikka - testitapaus luotu
