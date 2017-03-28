@@ -13,7 +13,7 @@ TCID-4 testissä pyritään testaamaan sitä, kuinka järjestelmä käyttäytyy,
 
 ## Alkutilanne (Pre-state):
 
-Alkutilanne on, että luodaan muutamia botteja admin-oikeuksilla luomaan testiksi luotuun opinnäytetyöhön arvosteluja..
+Alkutilanne on, että luodaan muutamia botteja admin-oikeuksilla luomaan testiksi luotuun opinnäytetyöhön arvosteluja.
 
 ## Testiaskeleet (Test Steps)
 
