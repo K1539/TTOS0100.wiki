@@ -125,9 +125,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 [Linkki mock-uppiin](https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5TTlQxZkdHNVFBZA==)
 
-[[student.labranet.jamk.fi/~K1539/tiedostot/Sieppaa.PNG]]
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
 
 
 | Ominaisuus | Prioriteetti |
@@ -137,20 +135,12 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | [Varoitus liian kauan paikallaan olosta](Paikallaanolo) | Melko tärkeä | 
 
 
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
 ### Dokumentit, standardit ja lähteet
 
 
 
+## Lähteet
 
-*Lähteet*
+https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 
-TODO 
 
