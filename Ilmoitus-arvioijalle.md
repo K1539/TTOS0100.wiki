@@ -24,9 +24,9 @@ Opiskelija lataa opinnäytetyönsä palveluun. Kun opinnäytetyö on onnistunees
 
 
 
-[Testitapaus 1](Testitapaus 1)
-[Testitapaus 2](Testitapaus 2)
-[Testitapaus 3](Testitapaus 3) 
+* [Testitapaus 1](Testitapaus-1)
+* [Testitapaus 2](Testitapaus-2)
+* [Testitapaus 3](Testitapaus-3) 
 
 
 
