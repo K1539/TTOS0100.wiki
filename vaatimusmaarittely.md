@@ -31,9 +31,11 @@ Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan o
  * [Vertaisarvioija](Vertaisarvioija)
 
 
+## Käyttötapaukset
+[Käyttötapaus 1](Use-case-1)
+[Käyttötapaus 2](Use-case-2)
+
 ## Sidosryhmäkuva (Stakeholder map)
-
-
 
 ![](https://i.imgur.com/1uzp0Xw.png)
 
