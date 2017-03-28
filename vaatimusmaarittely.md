@@ -123,11 +123,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 
 ## Palvelu MockUp-prototyyppi
 
-Linkki mock-uppiin:
-https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5TTlQxZkdHNVFBZA==
-
-
-![]()
+[Linkki mock-uppiin](https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5TTlQxZkdHNVFBZA==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -139,30 +135,6 @@ https://www.fluidui.com/editor/live/livePreview/cF8xSHNINFB0YTF2Tm51eUo2cG55Mk5T
 | [Opinnäytetyön lataamisesta ilmoitus arvioijalle](Ilmoitus-arvioijalle) | Tärkeä | 
 | [Opinnäytetyön arviointien keskiarvon laskeminen](Keskiarvon-laskeminen) | Melko tärkeä | 
 | [Varoitus liian kauan paikallaan olosta](Paikallaanolo) | Melko tärkeä | 
-
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
 
 
