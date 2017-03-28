@@ -90,7 +90,7 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | REQ006 | Opinnäytetyön onnistuneesta latauksesta tulee kuittaus näytölle | 
 | REQ007 | Onnistuneesta arvioinnista tulee näytölle kuittaus | 
 | REQ008 | Arvioinnista tulee arvioitavan opiskelijan sähköpostiin ilmoitus | 
-| REQ009 | Väärän tunnuksen/ salasanan antajalle 3 tunnin kielto (ip ban) | 
+| REQ009 | 3 Kertaa väärän tunnuksen/ salasanan antajalle 3 tunnin kielto (ip ban) | 
 | REQ010 | 15 minuuttia epäaktiivisena oleva käyttäjä kirjataan automaattisesti ulos. | 
 | REQ011 | Työn lataaminen on oltava helppoa | 
 | REQ012 | Yleinen käyttökokemus on oltava sujuva | 
