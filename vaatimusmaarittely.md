@@ -32,8 +32,8 @@ Ossi Opiskelija työstää opinnäytetyötään ja saa sen valmiiksi. Saatuaan o
 
 
 ## Käyttötapaukset
-[Käyttötapaus 1](Use-case-1)
-[Käyttötapaus 2](Use-case-2)
+* [Käyttötapaus 1](Use-case-1)
+* [Käyttötapaus 2](Use-case-2)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
