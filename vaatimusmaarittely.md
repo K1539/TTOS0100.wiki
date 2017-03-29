@@ -127,9 +127,6 @@ Opiskelija saa opinnäytetyön valmiiksi. Valmis työ ladataan opinnäytetyön a
 | [Varoitus liian kauan paikallaan olosta](Paikallaanolo) | Melko tärkeä | 
 
 
-### Dokumentit, standardit ja lähteet
-
-
 
 ## Lähteet
 
